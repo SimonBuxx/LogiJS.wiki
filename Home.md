@@ -6,9 +6,9 @@ If you find any bugs or have an idea, please feel free to create a new issue.
 ### Tech Stack
 * JavaScript
 * p5.js
-* lodash.js
+* JSHint - to ensure a good and uniform coding standard
+* Stickler CI - to automatically lint pull requests
 
 ### Planning to use
 * Node.js - to set up a web server that serves the sketch files and handles cloud saving without the save dialog
-* ESLint - to build up and keep a good coding standard
 * Flow - to enable static type checking
