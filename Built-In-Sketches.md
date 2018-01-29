@@ -37,12 +37,16 @@ Advanced four bit counter with start/stop and load
 One slice of the four bit ALU, can be concatinated to form an ALU for multiple bits
 * **cpu**
 A little example for a machine that can run basic algorithms but has no jump.
+* **d-clocked**
+A D-Flipflop that accepts the D signal whenever the clock is active, not only on the edges, like d-flipflop does
 * **d-flipflop**
 D-flipflop with clock and load input, based on the RS-flipflop
 * **halbadd**
 Half adder made out of two gates
 * **newcpu**
 Machine that uses advcounter and can do jumps and conditional jumps
+* **rs-clocked**
+An RS-Flipflop that accepts the R/S signals only if the clock is active
 * **rsNoWhobble**
 RS-flipflop with some logic that prevents it from going in the unstable ("whobble") state
 * **traffic**
@@ -53,4 +57,5 @@ Full adder, made out of two half adders and one gate
 File with almost eightthousand wire segments, for benchmarking purposes. Ruins the performance
 but runs fine in simulation mode due to internal compressing
 ### You can load a sketch by typing the name into the edit field in the top right corner of the LogiJS window and clicking "Load". You can import a sketch as a custom element by clicking "Import".
-These sketches are not made by professionals and can contain bugs.
+**At the moment, there is no option to save sketches to the cloud. Please use a local copy when loading or importing own sketches.**
+These sketches are not made by professionals and may contain bugs.
