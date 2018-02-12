@@ -37,6 +37,12 @@ Advanced four bit counter with start/stop and load
 One slice of the four bit ALU, can be concatinated to form an ALU for multiple bits
 * **cpu**
 A little example for a machine that can run basic algorithms but has no jump.
+* **cpunew**
+A bigger cpu that features 8x 4 Bits of RAM and an advanced instruction set. The control unit is exported into cpunew_ctrl.
+* **cpunew_ctrl**
+The control unit for cpunew
+* **cpunew_old**
+An older version of cpunew with the control unit integrated into the main sketch
 * **d-clocked**
 A D-Flipflop that accepts the D signal whenever the clock is active, not only on the edges, like d-flipflop does
 * **d-flipflop**
