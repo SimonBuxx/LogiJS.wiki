@@ -1,0 +1,1 @@
+Hey! If you have any feedback or ideas regarding LogiJS, please feel free to contact us on Twitter: https://www.twitter.com/logi_js
