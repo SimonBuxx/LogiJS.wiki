@@ -1,4 +1,3 @@
-# Tutorial
 ### The Basics
 If you want to use LogiJS for the first time, please let me tell you the basics on how to use it. We start simple.
 When you're opening the page, you see a grey canvas with a grid in front of you. This is the area where you'll develop
