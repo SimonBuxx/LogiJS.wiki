@@ -9,6 +9,6 @@ If you find any bugs or have an idea, please feel free to create a new issue.
 * JSHint - to ensure a good and uniform coding standard
 * Stickler CI - to automatically lint pull requests
 
-### Planning to use
-* Node.js - to set up a web server that serves the sketch files and handles cloud saving without the save dialog
-* Flow - to enable static type checking
+### Planned Features
+* An option to save and load sketches online (either a dedicated server hosting sketch files or a Google Drive/Dropbox option)
+* Support for VHDL, a leading hardware description language
