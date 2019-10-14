@@ -9,7 +9,7 @@ If you find any bugs or have an idea, please feel free to contact us.
 * **JSHint** - to ensure a good and uniform coding standard
 * **Stickler CI** - to automatically lint pull requests
 * **Bootstrap** - for the start page that leads to the Editor
-* **Cookie Consent by Insites** - as a cookie warning on the start page
+* **Cookie Consent by Osano** - as a cookie warning on the start page
 * **nginx** - Reverse proxy
 * **Node.js** - Backend framework
 * **Express** - Server framework for Node.js
